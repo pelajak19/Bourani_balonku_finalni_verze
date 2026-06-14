@@ -54,9 +54,11 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.pbPlatno);
+            this.KeyPreview = true;
             this.Name = "formHlavni";
             this.Text = "Hra bourání zdi";
             this.Load += new System.EventHandler(this.formHlavni_Load);
+            this.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.formHlavni_KeyPress);
             ((System.ComponentModel.ISupportInitialize)(this.pbPlatno)).EndInit();
             this.ResumeLayout(false);
 

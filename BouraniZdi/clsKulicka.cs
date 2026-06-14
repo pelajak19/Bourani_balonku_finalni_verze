@@ -17,13 +17,17 @@ namespace BouraniZdi
         int mintPosunX, mintPosunY;
         const int cnVelikost = 20;
 
-        // načtení souřadnice X
+        //------------------------------------------
+        // načtení souřadnice X kuličky
+        //------------------------------------------
         public int intX
         {
             get { return mintSouradniceX; }
         }
 
-        // načtení souřadnice Y
+        //------------------------------------------
+        // načtení souřadnice Y kuličky
+        //------------------------------------------
         public int intY
         {
             get { return mintSouradniceY; }
@@ -32,9 +36,9 @@ namespace BouraniZdi
         //------------------------------------------
         // konstruktor
         //------------------------------------------
-        public clsKulicka(Graphics objGrafika, int intX, int intY) 
+        public clsKulicka(Graphics objGrafika, int intX, int intY)
         {
-            //init kulicky
+            //inicializace kulicky
             mobjGrafika = objGrafika;
             mintSouradniceX = intX;
             mintSouradniceY = intY;
@@ -42,7 +46,7 @@ namespace BouraniZdi
         }
 
         //------------------------------------------
-        // posunutí a vykreselní kuličky
+        // posunutí a vykreslení kuličky
         //------------------------------------------
         public void PosunAVykresli()
         {
@@ -66,6 +70,18 @@ namespace BouraniZdi
 
             // vykreslit kuličku
             mobjGrafika.FillEllipse(Brushes.Teal, mintSouradniceX, mintSouradniceY, cnVelikost, cnVelikost);
+
         }
+
+        //------------------------------------------
+        // odraz od plošiny
+        //------------------------------------------
+        public void OdrazOdPlosiny()
+        {
+            mintPosunY = mintPosunY * (-1);
+        }
+
+        
+
     }
 }
